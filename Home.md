@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* K8853
+* Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
