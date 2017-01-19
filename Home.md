@@ -14,5 +14,5 @@ Tämä on harjoitustyön etusivu
 
 * Nimimerkki
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
