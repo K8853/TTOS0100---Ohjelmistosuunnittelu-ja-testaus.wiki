@@ -31,7 +31,7 @@
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](http://imgur.com/a/6ivnr)
+![](http://i.imgur.com/iw2JUX0.png)
 
 ## Asiakaspolku (Customer Journey)
 
