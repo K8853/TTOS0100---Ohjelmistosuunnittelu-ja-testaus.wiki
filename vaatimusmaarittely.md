@@ -31,7 +31,7 @@
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](http://student.labranet.jamk.fi/~K8853/Ohjelmistosuunnittelu/Stakeholdermap.png)
 
 ## Asiakaspolku (Customer Journey)
 
