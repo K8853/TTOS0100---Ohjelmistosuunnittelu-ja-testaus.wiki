@@ -31,7 +31,7 @@
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](http://student.labranet.jamk.fi/~K8853/Ohjelmistosuunnittelu/Stakeholdermap)
+![](http://student.labranet.jamk.fi/~K8853/Ohjelmistosuunnittelu/Stakeholdermap.png&disposition=attachment)
 
 ## Asiakaspolku (Customer Journey)
 
