@@ -35,7 +35,7 @@
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://student.labranet.jamk.fi/~K8853/Ohjelmistosuunnittelu/Asiakaspolku.jpg)
+![](http://imgur.com/a/xC9E1)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
