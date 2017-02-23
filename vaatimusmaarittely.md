@@ -25,16 +25,18 @@ Opiskelija työstää niin projektia pitkään, että arvioija #1 toteaa että v
 
 Nyt opiskelija viimeistelee päättötyönsä, ja lähettää projektin arviotavaksi. Arvioinnin jälkeen opiskelija saa arvosanan päättötyöstään.
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät ja Asiakasprofiilit
 
-## Sidosryhmäkuva (Stakeholder map)
+## Sidosryhmäkuva
 
 ![](http://i.imgur.com/iw2JUX0.png)
 
-## Asiakaspolku (Customer Journey)
+## Asiakaspolku
 
 ![](http://i.imgur.com/o7ioH1e.jpg)
 
+### Profiilit
+PROFIILIT TULEE TÄNNE
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
