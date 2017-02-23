@@ -30,11 +30,6 @@ Asiakkaamme haluaa järjestelmän, joka on mahdollisimman paljon automatisoitu. 
 * Opiskelija viimeistelee päättötyön, ja lähettää sen arvioitavaksi.
 * Arviointikone lähettää viestin kaikille arvioijille jossa on linkki arviointilomakkeeseen. Vastaukset saatuaan kone      syöttää arvostelun eteenpäin, järjestelmän ulkopuolelle.
 
-
-### Vaatimusmäärittelytyön tilaaja
-
-### Vaatimusmäärittelyn toimittaja
-
 ## Asiakastarina
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
