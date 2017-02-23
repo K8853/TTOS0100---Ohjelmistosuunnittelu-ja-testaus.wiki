@@ -15,6 +15,16 @@ Asiakkaamme haluaa järjestelmän, joka on mahdollisimman paljon automatisoitu. 
 
 ## Asiakastarina
 
+Opiskelijan asiakastarina
+
+Opiskelijalla välähtää päässä, ja keksii idean päättötyölleen. Opiskelija syöttää ehdotuksen järjestelmään, ja odottaa sen jälkeen KV-vastaavan hyväksyntää.
+
+Kun vastaus viimein saapuu, siinä ilmotetaan onko ehdotus hyväksytty, ja ketkä toimivat ohjaajina. Tämän jälkeen opiskelija rupeaa työstämän projektiaan, ja välillä päivittää sitä järjestelmään että arvioija #1 voi antaa välipalautteensa projektista. 
+
+Opiskelija työstää niin projektia pitkään, että arvioija #1 toteaa että voidaan laittaa eteenpäin arvioija #2:lle, joka sitten vielä lukaisee työn läpi, ja antaa oman palautteensa siitä opiskelijalle. 
+
+Nyt opiskelija viimeistelee päättötyönsä, ja lähettää projektin arviotavaksi. Arvioinnin jälkeen opiskelija saa arvosanan päättötyöstään.
+
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 ## Sidosryhmäkuva (Stakeholder map)
