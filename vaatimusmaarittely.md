@@ -17,9 +17,19 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
-## Johdatus
+### Johdatus
+
+Tilaaja, tässä tapauksessa Karo, on tilannut järjestelmän päättötyön arviointiprosessiin. Tilaajalla on tällä hetkellä sivu, joka ajaa osaa tästä prosessista.
 
 ### Palvelukuvaus
+
+Asiakkaamme haluaa järjestelmän, joka on mahdollisimman paljon automatisoitu. Eli siis, käyttäjä eli oppilas syöttää järjestelmään päättötyöehdotuksen, mikä sitten automaattisesti etenee vaiheittain.
+* Päättötyö menee KV-vastaavalle, joka hyväksyy päättötyöehdotuksen.
+* Ohjaajat vastaanottavat päättötyöehdotuksen, pääasiallinen ohjaaja neuvoo tässä vaiheessa opiskelijaa, ennenkuin järjestelmässä edetään.
+* Toinen ohjaaja lukee päättötyön läpi, ja ehdottaa vielä viimeiset korjausehdotuksensa.
+* Opiskelija viimeistelee päättötyön, ja lähettää sen arvioitavaksi.
+* Arviointikone lähettää viestin kaikille arvioijille jossa on linkki arviointilomakkeeseen. Vastaukset saatuaan kone      syöttää arvostelun eteenpäin, järjestelmän ulkopuolelle.
+
 
 ### Vaatimusmäärittelytyön tilaaja
 
