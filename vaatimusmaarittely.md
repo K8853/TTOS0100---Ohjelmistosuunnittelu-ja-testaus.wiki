@@ -31,12 +31,12 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 
 ![](http://i.imgur.com/iw2JUX0.png)
 
+### Profiilit
+[https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Elias-Igs-Opiskelija/_edit](Elias Igs - Opiskelija)
+
 ## Asiakaspolku
 
 ![](http://i.imgur.com/o7ioH1e.jpg)
-
-### Profiilit
-PROFIILIT TULEE TÄNNE
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
