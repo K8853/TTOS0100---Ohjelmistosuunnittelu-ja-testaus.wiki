@@ -43,8 +43,8 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 
 ![](http://i.imgur.com/o7ioH1e.jpg)
 
-*** Opiskelijan yksilöpolku
-* https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Opiskelija---Yksil%C3%B6polku
+### Opiskelijan yksilöpolku
+* [Opiskelija - Yksilöpolku](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Opiskelija---Yksil%C3%B6polku)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
