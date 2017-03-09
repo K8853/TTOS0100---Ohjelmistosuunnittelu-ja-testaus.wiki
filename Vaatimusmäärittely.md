@@ -25,7 +25,7 @@ Opiskelija työstää niin projektia pitkään, että arvioija #1 toteaa että v
 
 Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotavaksi. Arvioinnin jälkeen opiskelija saa arvosanan päättötyöstään.
 
-## Sidosryhmät ja Asiakasprofiilit
+## Sidosryhmät ja profiilit
 
 ## Sidosryhmäkuva
 
