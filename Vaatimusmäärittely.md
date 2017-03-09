@@ -27,7 +27,7 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 
 ## Sidosryhmät ja profiilit
 
-## Sidosryhmäkuva
+### Sidosryhmäkuva
 
 ![](http://i.imgur.com/iw2JUX0.png)
 
