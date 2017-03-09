@@ -37,6 +37,7 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 * [Kirsi Harava - Ohjaaja 2](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Kirsi-Harava)
 * [Harri Hakkeri - Hakkeri](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Harri-Hakkeri)
 * [Verneri Vertainen - Vertaisarvioija](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Verneri-Vertainen)
+* [Kari Kolee - Opetusvastaava](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Kari-Kolee)
 
 ## Asiakaspolku
 
