@@ -32,8 +32,8 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 ![](http://i.imgur.com/iw2JUX0.png)
 
 ### Profiilit
-[Elias Igs - Opiskelija](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Elias-Igs-Opiskelija)
-[Olli Ohjaaja - Ohjaaja](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Olli-Ohjaaja)
+* [Elias Igs - Opiskelija](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Elias-Igs-Opiskelija)
+* [Olli Ohjaaja - Ohjaaja](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Olli-Ohjaaja)
 
 ## Asiakaspolku
 
