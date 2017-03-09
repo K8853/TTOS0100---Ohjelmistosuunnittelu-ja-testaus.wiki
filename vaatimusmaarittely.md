@@ -9,8 +9,8 @@ Tilaaja, tässä tapauksessa Karo, on tilannut järjestelmän päättötyön arv
 Asiakkaamme haluaa järjestelmän, joka on mahdollisimman paljon automatisoitu. Eli siis, käyttäjä eli oppilas syöttää järjestelmään päättötyöehdotuksen, mikä sitten automaattisesti etenee vaiheittain.
 * Päättötyö menee KV-vastaavalle, joka hyväksyy päättötyöehdotuksen.
 * Ohjaajat vastaanottavat päättötyöehdotuksen, pääasiallinen ohjaaja neuvoo tässä vaiheessa opiskelijaa, ennenkuin järjestelmässä edetään.
-* Toinen ohjaaja lukee päättötyön läpi, ja ehdottaa vielä viimeiset korjausehdotuksensa.
-* Opiskelija viimeistelee päättötyön, ja lähettää sen arvioitavaksi.
+* Toinen ohjaaja lukee päättötyön läpi ja ehdottaa vielä viimeiset korjausehdotuksensa.
+* Opiskelija viimeistelee päättötyön ja lähettää sen arvioitavaksi.
 * Arviointikone lähettää viestin kaikille arvioijille jossa on linkki arviointilomakkeeseen. Vastaukset saatuaan kone      syöttää arvostelun eteenpäin, järjestelmän ulkopuolelle.
 
 ## Asiakastarina
@@ -19,11 +19,11 @@ Opiskelijan asiakastarina
 
 Opiskelijalla välähtää päässä, ja keksii idean päättötyölleen. Opiskelija syöttää ehdotuksen järjestelmään, ja odottaa sen jälkeen KV-vastaavan hyväksyntää.
 
-Kun vastaus viimein saapuu, siinä ilmotetaan onko ehdotus hyväksytty, ja ketkä toimivat ohjaajina. Tämän jälkeen opiskelija rupeaa työstämän projektiaan, ja välillä päivittää sitä järjestelmään että arvioija #1 voi antaa välipalautteensa projektista. 
+Kun vastaus viimein saapuu, siinä ilmotetaan onko ehdotus hyväksytty ja ketkä toimivat ohjaajina. Tämän jälkeen opiskelija rupeaa työstämän projektiaan ja välillä päivittää sitä järjestelmään että arvioija #1 voi antaa välipalautteensa projektista. 
 
 Opiskelija työstää niin projektia pitkään, että arvioija #1 toteaa että voidaan laittaa eteenpäin arvioija #2:lle, joka sitten vielä lukaisee työn läpi, ja antaa oman palautteensa siitä opiskelijalle. 
 
-Nyt opiskelija viimeistelee päättötyönsä, ja lähettää projektin arviotavaksi. Arvioinnin jälkeen opiskelija saa arvosanan päättötyöstään.
+Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotavaksi. Arvioinnin jälkeen opiskelija saa arvosanan päättötyöstään.
 
 ## Sidosryhmät ja Asiakasprofiilit
 
