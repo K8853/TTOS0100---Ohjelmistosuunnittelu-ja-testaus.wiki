@@ -25,6 +25,13 @@ Opiskelija työstää niin projektia pitkään, että arvioija #1 toteaa että v
 
 Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotavaksi. Arvioinnin jälkeen opiskelija saa arvosanan päättötyöstään.
 
+## Asiakaspolku
+
+![](http://i.imgur.com/o7ioH1e.jpg)
+
+### Opiskelijan yksilöpolku
+* [Opiskelija - Yksilöpolku](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Opiskelija---Yksil%C3%B6polku)
+
 ## Sidosryhmät ja profiilit
 
 ### Sidosryhmäkuva
@@ -38,13 +45,6 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 * [Harri Hakkeri - Hakkeri](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Harri-Hakkeri)
 * [Verneri Vertainen - Vertaisarvioija](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Verneri-Vertainen)
 * [Kari Kolee - Opetusvastaava](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Kari-Kolee)
-
-## Asiakaspolku
-
-![](http://i.imgur.com/o7ioH1e.jpg)
-
-### Opiskelijan yksilöpolku
-* [Opiskelija - Yksilöpolku](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Opiskelija---Yksil%C3%B6polku)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
