@@ -50,7 +50,7 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 ![Touchpoint](http://i.imgur.com/XZ938NY.png)
 
 ## Mockup
-[Mockup - prototyyppi](https://ninjamock.com/s/S6QQJ)
+### [Mockup - prototyyppi](https://ninjamock.com/s/S6QQJ)
 ![Mockup-kuva](https://camo.githubusercontent.com/5f68a55cff71a6039475719550a97a5d1cf0ff54/687474703a2f2f692e696d6775722e636f6d2f6756694a6165582e706e67)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
