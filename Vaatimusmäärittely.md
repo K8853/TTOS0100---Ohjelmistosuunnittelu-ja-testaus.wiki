@@ -47,7 +47,7 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 * [Kari Kolee - Opetusvastaava](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Kari-Kolee)
 
 **Touchpoint
-![Touchpoint](http://imgur.com/50d7919d-f001-40f6-ad6b-9b1fd7ebbb0c)
+![Touchpoint](http://i.imgur.com/XZ938NY.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
