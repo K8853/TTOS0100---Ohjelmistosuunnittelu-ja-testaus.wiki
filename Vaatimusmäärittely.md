@@ -53,16 +53,21 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 ### [Mockup - prototyyppi](https://ninjamock.com/s/S6QQJ)
 ![Mockup-kuva](https://camo.githubusercontent.com/5f68a55cff71a6039475719550a97a5d1cf0ff54/687474703a2f2f692e696d6775722e636f6d2f6756694a6165582e706e67)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
+## Palvelun yleisiä toiminnallisia vaatimuksia 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| EB1328 |  | Mikä osa-alue | Kuka vastaa | 
+| EB1329 | Opiskelijan pitää pystyä kirjautumaan järjestelmään | Käytettävyys | Pasi Hassani | 
+| EB1330 | Opiskelijan pitää pystyä lataamaan sopimukset järjestelmään | Käytettävyys | Pasi Hassani | 
+| EB1331 | Ohjaajan pitää pystyä muokkaamaan ja lukemaan raporttia lataamatta sitä | Käytettävyys | Pasi Hassani | 
+| EB1332 | Opiskelijan pitää pystyä muokkaamaan vertaisarvioijan tietoja | Tiedonhallinta | Pasi Hassani | 
+| EB1333 | Opinnäytetöitä pitää pystyä poistamaan järjestelmästä | Tiedonhallinta | Pasi Hassani | 
+| EB1334 | Järjestelmän pitää pystyä ilmoittamaan missä vaiheessa arviointi on | Tiedonhallinta | Pasi Hassani | 
+| EB1335 | Järjestelmän pitää pystyä näyttämään milloin työ on tuotu ja milloin sitä on muokattu | Käytettävyys | Pasi Hassani | 
+| EB1336 | Järjestelmän pitää pystyä näyttämään ketkä ovat työtä arvioineet | Viestintä | Pasi Hassani | 
+| EB1337 | Työ pitää olla myös ladattavissa omalle koneelle | Käytettävyys | Pasi Hassani | 
+
 
 
 
