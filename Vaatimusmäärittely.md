@@ -68,10 +68,6 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 | EB1336 | Järjestelmän pitää pystyä näyttämään ketkä ovat työtä arvioineet | Viestintä | Pasi Hassani | 
 | EB1337 | Työ pitää olla myös ladattavissa omalle koneelle | Käytettävyys | Pasi Hassani | 
 
-## Yleiset käyttötapaukset (General Use Cases)
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
@@ -97,6 +93,10 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 |:-:|:-:|:-:|:-:|
 | EBINS1344 | Yhteyden pitää olla salattu | Tietoturva | Pasi Hassani | 
 | EBINS1345 | Järjestelmän täytyy olla DDoS-suojattu | Tietoturva | Pasi Hassani | 
+
+## Yleiset käyttötapaukset (General Use Cases)
+
+![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 
 
 ## Palvelu MockUp-prototyyppi
