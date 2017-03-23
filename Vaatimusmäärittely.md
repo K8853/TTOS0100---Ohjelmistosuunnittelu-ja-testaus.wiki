@@ -57,7 +57,7 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| EB1328 |  | Mikä osa-alue | Kuka vastaa | 
+| EB1328 | Järjestelmän pitää olla yhteydessä asio-tietokantaan | Tiedonhallinta | Pasi Hassani | 
 | EB1329 | Opiskelijan pitää pystyä kirjautumaan järjestelmään | Käytettävyys | Pasi Hassani | 
 | EB1330 | Opiskelijan pitää pystyä lataamaan sopimukset järjestelmään | Käytettävyys | Pasi Hassani | 
 | EB1331 | Ohjaajan pitää pystyä muokkaamaan ja lukemaan raporttia lataamatta sitä | Käytettävyys | Pasi Hassani | 
