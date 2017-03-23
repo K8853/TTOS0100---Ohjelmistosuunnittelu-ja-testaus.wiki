@@ -68,23 +68,9 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 | EB1336 | Järjestelmän pitää pystyä näyttämään ketkä ovat työtä arvioineet | Viestintä | Pasi Hassani | 
 | EB1337 | Työ pitää olla myös ladattavissa omalle koneelle | Käytettävyys | Pasi Hassani | 
 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
