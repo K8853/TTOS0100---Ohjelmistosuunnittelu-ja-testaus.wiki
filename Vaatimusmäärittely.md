@@ -74,43 +74,29 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-### Suorituskyky? (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| EBI1338 | Pitää toimia jokaisessa selaimessa | Käytettävyys | Pasi Hassani | 
+| EBI1339 | Pitää toimia kaikissa verkoissa | Käytettävyys | Pasi Hassani | 
+| EBI1340 | Pitää olla yhteydessä koulun tietokantaan | Yleinen | Pasi Hassani | 
+| EBI1341 | Järjestelmän pitää ilmoittaa muokatuista tiedoista oppilaalle | Viestintä | Pasi Hassani | 
+| EBI1342 | Järjestelmän täytyy olla vakaa | Suorituskyky | Pasi Hassani | 
 
-### Luotettavuus?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
+### Suorituskyky
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| EBIN1343 | Järjestelmä ei saa kuormittua liikaa | Suorituskyky | Pasi Hassani | 
+| EBIN1344 | Järjestelmän pitää toimia usealla palvelimella, ei vain yhdellä | Suorituskyky | Pasi Hassani | 
 
-### Käytettävyys
+
+### Tietoturva
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| EBINS1344 | Yhteyden pitää olla salattu | Tietoturva | Pasi Hassani | 
+| EBINS1345 | Järjestelmän täytyy olla DDoS-suojattu | Tietoturva | Pasi Hassani | 
 
 
 ## Palvelu MockUp-prototyyppi
