@@ -52,6 +52,7 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 ## Käyttötapauksia
 
 ### [Käyttötapaus: Login](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus:-Login)
+### [Käyttötapaus: Versionhallinta](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Use-Case:-Versionhallinta)
 
 
 ## Mockup
