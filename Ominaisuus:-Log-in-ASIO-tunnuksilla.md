@@ -23,4 +23,4 @@ Käytön helpottamiseksi ja selkeyttämiseksi, kirjautuminen tapahtuu ASIO-tunnu
 ## Ominaisuuteen liittyvät testitapaukset
 | Testi | Testin lähde | Kuka vastaa 
 |:-:|:-:|:-:|
-| Testitapaus | [Käyttötapaus 1: Login](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus:-Login) | Testaaja |
+| [Testitapaus](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1) | [Käyttötapaus 1: Login](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus:-Login) | Testaaja |
