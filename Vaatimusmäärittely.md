@@ -104,3 +104,4 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 |Ominaisuus|
 |:-:|
 | [Login ASIO-tunnuksilla](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus:-Log-in-ASIO-tunnuksilla) |
+| [Versionhallinta](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus:-Versionhallinta) |
