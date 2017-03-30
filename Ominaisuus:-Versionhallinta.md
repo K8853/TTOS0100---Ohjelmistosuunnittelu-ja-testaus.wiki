@@ -26,4 +26,4 @@ Opinnäytetyön työstämisen, palautteen ja väliarviointien antamisen helpotta
 ## Ominaisuuteen liittyvät testitapaukset
 | Testi | Testin lähde | Kuka vastaa |
 |:-:|:-:|:-:|
-| Testitapaus | [Käyttötapaus 2: Versionhallinta](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus:-Versionhallinta) | Testaaja |
+| [Testitapaus](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2) | [Käyttötapaus 2: Versionhallinta](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus:-Versionhallinta) | Testaaja |
