@@ -99,3 +99,8 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 |:-:|:-:|:-:|:-:|
 | EBINS1344 | Yhteyden pitää olla salattu | Tietoturva | Pasi Hassani | 
 | EBINS1345 | Järjestelmän täytyy olla DDoS-suojattu | Tietoturva | Pasi Hassani | 
+
+### Tärkeimmät tunnistetut ominaisuudet
+|Ominaisuus|
+|:-:|
+| [Login ASIO-tunnuksilla](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus:-Log-in-ASIO-tunnuksilla) |
