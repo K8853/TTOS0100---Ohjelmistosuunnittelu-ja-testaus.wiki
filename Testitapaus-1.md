@@ -15,7 +15,7 @@ Testi on suunniteltu [Käyttötapaus 1: Login](https://github.com/K8853/TTOS0100
 ## Alkutilanne
 * Opiskelijalla pitää olla ASIO-tunnukset, ja vaadittavat tiedot ASIO-tietokannassa
 
-## Testiaskeleert
+## Testiaskeleet
 | Askel | Odotettu tulos |
 |:-:|:-:|
 | Syötetään login tiedot ja painetaan login nappia | Opiskelija pääsee sisään palveluun |
