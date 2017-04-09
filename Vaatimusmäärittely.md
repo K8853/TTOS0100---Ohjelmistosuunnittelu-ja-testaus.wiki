@@ -51,6 +51,7 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 
 ## Yleiset käyttötapaukset
 ![usecase](http://i.imgur.com/R9gcLhF.png)
+![usecase](http://i.imgur.com/V2U2l76.png)
 
 ## Käyttötapauksia
 
