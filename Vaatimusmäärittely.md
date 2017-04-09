@@ -49,6 +49,9 @@ Nyt opiskelija viimeistelee päättötyönsä ja lähettää projektin arviotava
 ## Touchpoint
 ![Touchpoint](http://i.imgur.com/XZ938NY.png)
 
+## Yleiset käyttötapaukset
+![usecase](http://i.imgur.com/R9gcLhF.png)
+
 ## Käyttötapauksia
 
 ### [Käyttötapaus: Login](https://github.com/K8853/TTOS0100---Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus:-Login)
